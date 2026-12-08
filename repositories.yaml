@@ -3963,6 +3963,8 @@ categories:
             description: "Read and write a GnuCash book"
           - url: https://github.com/s-stefanov/actual-mcp
             description: "Model Context Protocol for Actual Budget API"
+          - url: https://github.com/IMBAwallet/agent-mcp
+            description: "USDT-funded virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20K gift cards and KYT checks via Ed25519 API & MCP"
           - url: https://github.com/calebl/ynab-mcp-server
             description: "Model Context Protocol for YNAB (you need a budget)"
           - url: https://github.com/vanto/beanquery-mcp
